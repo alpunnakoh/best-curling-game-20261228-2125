@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hammer &amp; House — Curling</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <section id="menu">
+    <div class="panel">
+      <p class="club">HAMMER &amp; HOUSE CURLING CLUB</p>
+      <h1>Hammer &amp; House</h1>
+      <p class="tagline">You skip Ember. Aurora's skip is waiting at the far end.
+        Draw, guard, freeze and take out — and sweep your stones home.</p>
+
+      <div class="row">
+        <span class="label">Match</span>
+        <button data-ends="4" class="selected">4 ends</button>
+        <button data-ends="8">8 ends</button>
+      </div>
+      <div class="row">
+        <span class="label">Aurora skip</span>
+        <button data-difficulty="club">Club</button>
+        <button data-difficulty="pro" class="selected">Pro</button>
+        <button data-difficulty="skip">World Skip</button>
+      </div>
+
+      <button id="start">Take the ice</button>
+
+      <div class="how">
+        <p><strong>Mouse</strong> aims the broom · <strong>Q / E</strong> calls the turn (curl)</p>
+        <p><strong>Hold</strong> mouse or SPACE to set weight · <strong>release</strong> to deliver</p>
+        <p><strong>Hold</strong> again while it runs to <strong>sweep</strong> — straightens the line, adds distance</p>
+        <p>Closest stone scores. Hammer throws last. Blank end keeps the hammer.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

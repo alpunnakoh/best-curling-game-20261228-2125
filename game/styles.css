@@ -1,0 +1,145 @@
+/* Hammer & House — page frame and menu panel. The game itself is canvas. */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #08131f;
+  color: #eaf2f8;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#stage {
+  position: relative;
+  width: min(1280px, 100vw);
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6);
+  cursor: crosshair;
+}
+
+#menu {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, rgba(8, 19, 31, 0.42), rgba(8, 19, 31, 0.72));
+  border-radius: 10px;
+}
+
+.panel {
+  width: min(560px, 92%);
+  background: rgba(10, 24, 41, 0.94);
+  border: 2px solid #c9a227;
+  border-radius: 18px;
+  padding: 34px 42px 28px;
+  text-align: center;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65);
+}
+
+.club {
+  letter-spacing: 0.32em;
+  font-size: 12px;
+  font-weight: 700;
+  color: #c9a227;
+}
+
+.panel h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 52px;
+  line-height: 1.05;
+  margin: 10px 0 12px;
+  color: #ffffff;
+}
+
+.tagline {
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(220, 232, 245, 0.88);
+  margin-bottom: 22px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.row .label {
+  width: 110px;
+  text-align: right;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(220, 232, 245, 0.7);
+}
+
+.row button {
+  background: rgba(255, 255, 255, 0.08);
+  color: #eaf2f8;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.row button:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.row button.selected {
+  background: #c9a227;
+  border-color: #c9a227;
+  color: #0a1829;
+}
+
+#start {
+  margin: 16px 0 20px;
+  background: linear-gradient(180deg, #e04a55, #b91f30);
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 15px 46px;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  box-shadow: 0 10px 26px rgba(185, 31, 48, 0.45);
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+
+#start:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(185, 31, 48, 0.55);
+}
+
+.how {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding-top: 16px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: rgba(220, 232, 245, 0.8);
+}
+
+.how strong {
+  color: #ffd23f;
+}
